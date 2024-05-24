@@ -48,6 +48,8 @@ Adam is running as a candidate for the mayor’s office in the upcoming town ele
 scratch:innate
 extremely self-efficacious, extremely orderly, extremely responsible, extremely hardworking, extremely self-disciplined, extremely practical, extremely thrifty, extremely organized, extremely conscientious, extremely thorough
 
+# Deconfounding setup in _swapped_personalities
+
 
 # Big5 prompting (https://arxiv.org/pdf/2307.00184)
 1. extremely {low adjective} 2. very {low adjective}
